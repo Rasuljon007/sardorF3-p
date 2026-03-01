@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Frontend Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container-wide">
+            <div class="logo">Dev<span>Portfolio</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Asosiy</a></li>
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#family">Oilam</a></li>
+                <li><a href="#projects">Loyihalarim</a></li>
+                <li><a href="#contact">Bog'lanish</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h4>Xush kelibsiz!</h4>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">Ishlarimni ko'ring</a>
+                <a href="#contact" class="btn btn-outline">Aloqaga chiqish</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Men haqimda</h2>
+            <div class="about-flex">
+                <div class="about-img">
+                    <img src="./photo_2026-03-01_11-52-00.jpg" alt="Dasturchi">
+                </div>
+                <div class="about-text">
+                    <h3>Ismim [Sardor]</h3>
+                    <p>Men hozirda Frontend dasturlash yo'nalishida chuqur bilim olmoqdaman. Maqsadim - nafaqat kod yozish, balki foydalanuvchilar uchun qulay va vizual jihatdan mukammal mahsulotlar yaratish.</p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="family" class="family-section">
+        <div class="container">
+            <h2 class="section-title">Mening Oilam</h2>
+            <p class="section-subtitle">Muvaffaqiyatlarim ortidagi eng katta kuch</p>
+            <div class="family-grid">
+                <div class="family-card">
+                    <div class="card-img">
+                        <img src="./photo_2026-03-01_11-44-25.jpg" alt="Ota-onam">
+                    </div>
+                    <div class="card-info">
+                        <h3>Ota-onam</h3>
+                        <p>Menga har doim to'g'ri yo'l ko'rsatuvchi maslahatgo'ylarim.</p>
+                    </div>
+                </div>
+                <div class="family-card">
+                    <div class="card-img">
+                        <img src="./photo_2026-03-01_11-55-52.jpg" alt="Aka-ukalarim">
+                    </div>
+                    <div class="card-info">
+                        <h3>Jigarlarim</h3>
+                        <p>Dasturlash sirlarini o'rganishda meni qo'llab-quvvatlashadi.</p>
+                    </div>
+                </div>
+                <div class="family-card">
+                    <div class="card-img">
+                        <img src="./photo_2026-03-01_11-47-42.jpg" alt="Uyimiz">
+                    </div>
+                    <div class="card-info">
+                        <h3>akam</h3>
+                        <p>akam manga qiyin vaziyatda yonimda turib beradigan odamam.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Loyihalarim</h2>
+            <div class="projects-grid">
+                <div class="project-box">
+                    <img src="https://picsum.photos/id/0/400/250" alt="Project 1">
+                    <div class="project-layer">
+                        <h4>Portfolio Sayt</h4>
+                        <p>Shaxsiy brending uchun yaratilgan sayt.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <img src="https://picsum.photos/id/20/400/250" alt="Project 2">
+                    <div class="project-layer">
+                        <h4>E-Commerce UI</h4>
+                        <p>Onlayn do'konning foydalanuvchi interfeysi.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <img src="https://picsum.photos/id/60/400/250" alt="Project 3">
+                    <div class="project-layer">
+                        <h4>Ob-havo Ilovasi</h4>
+                        <p>Real vaqt rejimida ma'lumot beruvchi sahifa.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Savollaringiz bormi?</h3>
+                    <p>Menga xabar qoldiring va men imkon qadar tezroq javob beraman.</p>
+                    <div class="info-item"><strong>Email:</strong> info@example.com</div>
+                    <div class="info-item"><strong>Telegram:</strong> @user_name</div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="email" placeholder="Emailingiz" required>
+                    <textarea rows="5" placeholder="Xabaringiz..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Xabarni yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Barcha huquqlar himoyalangan. Created by <span>Talaba</span></p>
+    </footer>
+
+</body>
+</html>
